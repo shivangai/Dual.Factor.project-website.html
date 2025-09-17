@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dual‑Factor Vehicle Access — Patent Pending (Shivang Rajwanshi)</title>
+  <meta name="description" content="Patent‑backed vehicle access system using BLE proximity and fingerprint. Indian Patent Application No. 202511073065A, Published; Form‑18 filed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Noto Sans',Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol',sans-serif}
+    .badge{display:inline-flex;align-items:center;border-radius:9999px;border:1px solid rgba(0,0,0,0.08);padding:.25rem .6rem;font-size:.75rem;font-weight:600;background:rgba(255,255,255,.7);backdrop-filter:saturate(180%) blur(10px);box-shadow:0 1px 2px rgba(0,0,0,.06);}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:1rem;box-shadow:0 1px 2px rgba(0,0,0,.04);}
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gray-900 flex items-center justify-center text-white font-bold">VA</div>
+        <div>
+          <p class="text-sm font-semibold">Vehicle Access Security</p>
+          <p class="text-xs text-gray-500">BLE + Fingerprint · Patent Pending</p>
+        </div>
+      </div>
+      <nav class="hidden sm:flex items-center gap-6 text-sm">
+        <a href="#problem" class="hover:text-gray-700">Problem</a>
+        <a href="#solution" class="hover:text-gray-700">Solution</a>
+        <a href="#features" class="hover:text-gray-700">Features</a>
+        <a href="#ip" class="hover:text-gray-700">IP</a>
+        <a href="#architecture" class="hover:text-gray-700">Architecture</a>
+        <a href="#usecases" class="hover:text-gray-700">Use‑Cases</a>
+        <a href="#roadmap" class="hover:text-gray-700">Roadmap</a>
+        <a href="#contact" class="inline-flex items-center rounded-lg bg-gray-900 text-white px-3 py-1.5">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="badge">Indian Patent Application No. 202511073065A — Published</span>
+          <h1 class="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight">Dual‑Factor Biometric &amp; BLE Vehicle Access</h1>
+          <p class="mt-3 text-lg text-gray-600 max-w-xl">
+            Unlocks only when an enrolled phone is within BLE proximity <em>and</em> the fingerprint matches.
+            A policy‑driven MCU enforces authentication, logs events, and enables secure OTA updates.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center rounded-xl bg-gray-900 hover:bg-black text-white px-5 py-2.5 font-medium shadow">Request Pilot / NDA</a>
+            <a href="#ip" class="inline-flex items-center rounded-xl border px-5 py-2.5 font-medium">View IP Status</a>
+          </div>
+        </div>
+        <div>
+          <div class="card p-6">
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div class="p-4 rounded-2xl bg-gray-50 border">
+                <p class="text-gray-500">Auth Layer</p>
+                <p class="font-semibold">BLE + Fingerprint</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-gray-50 border">
+                <p class="text-gray-500">Controller</p>
+                <p class="font-semibold">Policy‑Driven MCU</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-gray-50 border">
+                <p class="text-gray-500">Fallback</p>
+                <p class="font-semibold">PIN / Voice</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-gray-50 border">
+                <p class="text-gray-500">Targets</p>
+                <p class="font-semibold">OEMs • EV • Fleets</p>
+              </div>
+            </div>
+            <p class="mt-4 text-xs text-gray-500">For evaluation only. Subject to NDA and patent rights.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section id="problem" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Problem</h2>
+        <p class="mt-2 text-gray-600 max-w-3xl">
+          Traditional keys/remotes rely on possession alone and are prone to relay attacks and cloning.
+          Single‑biometric systems verify identity but not possession, enabling spoof vectors.
+          Fleets and shared mobility require auditable, revocable, low‑friction access for multiple drivers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section id="solution" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Solution &amp; Innovation</h2>
+        <p class="mt-2 text-gray-600 max-w-3xl">
+          We combine <strong>BLE proximity</strong> (possession) with <strong>fingerprint verification</strong> (inherence).
+          The fingerprint sensor only wakes when an enrolled phone is in range, reducing spoof surface.
+          A microcontroller enforces policy, actuates lock I/O, and maintains on‑device logs.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="card p-5">
+          <h3 class="font-semibold">Dual‑Layer Gating</h3>
+          <p class="text-sm text-gray-600 mt-1">Biometric activates after BLE proximity is validated.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Revocable Keys</h3>
+          <p class="text-sm text-gray-600 mt-1">Pairing, key rotation, and access revocation via app.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Audit Trails</h3>
+          <p class="text-sm text-gray-600 mt-1">On‑device/app logs for compliance and fleet ops.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Fail‑Safe Access</h3>
+          <p class="text-sm text-gray-600 mt-1">PIN/voice fallback under defined policies.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Key Features</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="card p-5">
+          <h3 class="font-semibold">Retrofit‑Friendly</h3>
+          <p class="text-sm text-gray-600 mt-1">2W/3W/4W compatible MCU + I/O, minimal wiring.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Secure Pairing</h3>
+          <p class="text-sm text-gray-600 mt-1">BT/BLE enrollment with revocation and key rotation.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">OTA Updates</h3>
+          <p class="text-sm text-gray-600 mt-1">Policy + firmware updates with integrity checks.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">App &amp; Logs</h3>
+          <p class="text-sm text-gray-600 mt-1">Pair/unpair, user roles, event history, alerts.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Fallback Modes</h3>
+          <p class="text-sm text-gray-600 mt-1">PIN/voice when biometrics are unavailable.</p>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-semibold">Anti‑Replay</h3>
+          <p class="text-sm text-gray-600 mt-1">Nonces and rolling codes mitigate replay.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IP Status -->
+    <section id="ip" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="card p-6">
+        <p class="text-sm font-medium text-indigo-700">IP Status</p>
+        <p class="text-gray-800 font-semibold">Indian Patent Application No. 202511073065A — Published; Form‑18 filed (Under Examination)</p>
+        <p class="text-sm text-gray-600 mt-1">Title: Dual‑Factor Biometric and Proximity‑Based Vehicle Access (BLE + Fingerprint). 6 claims published.</p>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="architecture" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">High‑Level Architecture</h2>
+        <p class="mt-2 text-gray-600 max-w-3xl">Sensors → MCU (policy engine) → Actuator/ECU • Mobile app for pairing, enrollment, keys, and audit.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div class="card p-6">
+          <div class="bg-gray-50 rounded-xl p-5">
+            <svg viewBox="0 0 720 280" class="w-full h-auto text-gray-700">
+              <defs>
+                <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.15" />
+                </filter>
+              </defs>
+              <g filter="url(#shadow)">
+                <rect x="30" y="40" width="160" height="80" rx="14" fill="#ffffff" stroke="#e5e7eb"></rect>
+                <text x="110" y="80" text-anchor="middle" class="fill-current" font-size="13">BLE Module</text>
+                <text x="110" y="98" text-anchor="middle" class="fill-current" font-size="11">(Proximity)</text>
+
+                <rect x="30" y="150" width="160" height="80" rx="14" fill="#ffffff" stroke="#e5e7eb"></rect>
+                <text x="110" y="190" text-anchor="middle" class="fill-current" font-size="13">Fingerprint</text>
+                <text x="110" y="208" text-anchor="middle" class="fill-current" font-size="11">(Activates on BLE)</text>
+
+                <rect x="270" y="95" width="180" height="90" rx="14" fill="#ffffff" stroke="#e5e7eb"></rect>
+                <text x="360" y="138" text-anchor="middle" class="fill-current" font-size="13">MCU Policy Engine</text>
+                <text x="360" y="156" text-anchor="middle" class="fill-current" font-size="11">AuthN/AuthZ • Anti‑replay</text>
+
+                <rect x="510" y="95" width="180" height="90" rx="14" fill="#ffffff" stroke="#e5e7eb"></rect>
+                <text x="600" y="138" text-anchor="middle" class="fill-current" font-size="13">Actuator / ECU I/O</text>
+                <text x="600" y="156" text-anchor="middle" class="fill-current" font-size="11">Door • Ignition</text>
+              </g>
+              <g stroke="#9ca3af" fill="none" stroke-width="2">
+                <line x1="190" y1="80" x2="270" y2="140"></line>
+                <polygon points="270,140 260,134 260,146" fill="#9ca3af"></polygon>
+
+                <line x1="190" y1="190" x2="270" y2="140"></line>
+                <polygon points="270,140 260,146 260,134" fill="#9ca3af"></polygon>
+
+                <line x1="450" y1="140" x2="510" y2="140"></line>
+                <polygon points="510,140 500,134 500,146" fill="#9ca3af"></polygon>
+              </g>
+              <g filter="url(#shadow)">
+                <rect x="280" y="10" width="60" height="70" rx="12" fill="#ffffff" stroke="#e5e7eb"></rect>
+                <text x="310" y="46" text-anchor="middle" class="fill-current" font-size="11">App</text>
+                <text x="310" y="62" text-anchor="middle" class="fill-current" font-size="10">Pair/Enroll</text>
+              </g>
+              <g stroke="#9ca3af">
+                <line x1="310" y1="80" x2="310" y2="95"></line>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <div class="card p-5">
+            <h3 class="font-semibold">Security Model</h3>
+            <p class="text-sm text-gray-600 mt-1">Challenge‑response with nonces; biometric template stored securely; proximity threshold policy.</p>
+          </div>
+          <div class="card p-5">
+            <h3 class="font-semibold">Integration</h3>
+            <p class="text-sm text-gray-600 mt-1">MCU GPIO/CAN options for door/ignition; app SDK for OEM integration; cloud optional for fleets.</p>
+          </div>
+          <div class="card p-5">
+            <h3 class="font-semibold">Compliance</h3>
+            <p class="text-sm text-gray-600 mt-1">Designed to align with AIS/ISO practices; validation via ICAT/GARC recommended.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section id="usecases" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Use‑Cases</h2>
+        <p class="mt-2 text-gray-600 max-w-3xl">OEM integration, EV platforms, fleets/logistics, shared mobility, and security‑sensitive vehicles.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="card p-5"><p class="font-medium">OEM Integration</p><p class="text-sm text-gray-600 mt-1">MCU + SDK for door/ignition; fleet roles.</p></div>
+        <div class="card p-5"><p class="font-medium">EV Startups</p><p class="text-sm text-gray-600 mt-1">Retrofit kits; secure access modules.</p></div>
+        <div class="card p-5"><p class="font-medium">Fleets &amp; Logistics</p><p class="text-sm text-gray-600 mt-1">Audit trails; driver assignment; key revocation.</p></div>
+        <div class="card p-5"><p class="font-medium">Shared Mobility</p><p class="text-sm text-gray-600 mt-1">Phone‑as‑key + biometric check.</p></div>
+        <div class="card p-5"><p class="font-medium">Aftermarket Kits</p><p class="text-sm text-gray-600 mt-1">2W/3W/4W retrofits.</p></div>
+        <div class="card p-5"><p class="font-medium">Security‑Sensitive</p><p class="text-sm text-gray-600 mt-1">Multi‑user roles; strict policy.</p></div>
+      </div>
+    </section>
+
+    <!-- Business Model & Roadmap -->
+    <section id="roadmap" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold">Business Model &amp; Roadmap</h2>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="card p-6">
+          <h3 class="font-semibold">Business Model</h3>
+          <ul class="list-disc ml-5 text-sm text-gray-700 mt-2">
+            <li>Licensing to OEMs/Tier‑1s (NRE + per‑unit royalty)</li>
+            <li>B2B integration with R&amp;D/incubators; white‑label kits</li>
+            <li>Aftermarket kits + support; optional analytics for fleets</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <h3 class="font-semibold">Roadmap</h3>
+          <ul class="list-disc ml-5 text-sm text-gray-700 mt-2">
+            <li><strong>2025–26:</strong> Prototype, lab validation (ICAT/GARC), security tests</li>
+            <li><strong>2026–27:</strong> Pilots with incubators (NSRCEL, STPI MOTION), OEM demos</li>
+            <li><strong>2027+:</strong> Licensing &amp; scaled deployment; aftermarket kits</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="card p-6">
+        <h2 class="text-2xl font-bold mb-4">Contact</h2>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <p class="text-gray-700"><strong>Name:</strong> Shivang Rajwanshi</p>
+          <p class="text-gray-700"><strong>Email:</strong> <a href="mailto:shivangrajwanshi@gmail.com" class="text-indigo-600">shivangrajwanshi@gmail.com</a></p>
+          <p class="text-gray-700"><strong>Phone:</strong> <a href="tel:+919634402628" class="text-indigo-600">+91 96344 02628</a></p>
+          <p class="text-gray-700"><strong>Address:</strong> G 71 Shastri Nagar, Meerut 250004, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between gap-3 text-sm text-gray-600">
+      <p>© <span id="y"></span> Shivang Rajwanshi · Vehicle Access Security · Patent Pending</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#ip" class="hover:text-gray-900">IP Status</a>
+        <a href="#usecases" class="hover:text-gray-900">Use‑Cases</a>
+        <a href="#contact" class="hover:text-gray-900">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
